@@ -1,0 +1,38 @@
+# ── Python ─────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Virtual environments ────────────────────
+env/
+venv/
+.venv/
+ENV/
+
+# ── Extracted Instagram data ────────────────
+instagram_data/
+# If you use a custom --output name, add it here too
+
+# ── Session files (keep credentials private) 
+.session_*
+
+# ── OS files ───────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ───────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Dist / build ────────────────────────────
+dist/
+build/
+*.egg-info/
